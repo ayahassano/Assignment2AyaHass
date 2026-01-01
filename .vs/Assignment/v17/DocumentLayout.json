@@ -7,12 +7,28 @@
       "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\assignment.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:assignment.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\data\\ispcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:data\\ispcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\controllers\\billscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:controllers\\billscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,16 +43,8 @@
       "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:controllers\\serviceplanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\assignment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:assignment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\data\\ispcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:data\\ispcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -71,10 +79,6 @@
       "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:assignment.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|c:\\users\\tccco\\desktop\\assignment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{33954E26-74BE-4B5E-9356-FA1908B4E396}|Assignment.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TCCco\\Downloads\\ispmanagement_system_full_solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -85,11 +89,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "Assignment.csproj",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Assignment.csproj",
               "RelativeDocumentMoniker": "Assignment.csproj",
@@ -101,48 +105,29 @@
               "IsPinned": true
             },
             {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Assignment.http",
+              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Assignment.http",
+              "RelativeDocumentMoniker": "Assignment.http",
+              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Assignment.http",
+              "RelativeToolTip": "Assignment.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-30T20:37:11.064Z",
+              "EditorCaption": ""
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PaymentsController.cs",
-              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\PaymentsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\PaymentsController.cs",
-              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\PaymentsController.cs",
-              "RelativeToolTip": "Controllers\\PaymentsController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAgwDYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-11T18:58:13.5Z"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BillsController.cs",
-              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\BillsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\BillsController.cs",
-              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\BillsController.cs",
-              "RelativeToolTip": "Controllers\\BillsController.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAkwDUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-11T18:57:44.804Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TicketsController.cs",
-              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\TicketsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\TicketsController.cs",
-              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\TicketsController.cs",
-              "RelativeToolTip": "Controllers\\TicketsController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAkwDYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-11T18:57:11.092Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "SubscriptionsController.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\SubscriptionsController.cs",
               "RelativeDocumentMoniker": "Controllers\\SubscriptionsController.cs",
@@ -160,18 +145,87 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-11T18:41:30.258Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:54:09.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ISPContext.cs",
+              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Data\\ISPContext.cs",
+              "RelativeDocumentMoniker": "Data\\ISPContext.cs",
+              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Data\\ISPContext.cs",
+              "RelativeToolTip": "Data\\ISPContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:32:52.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T18:15:16.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TicketsController.cs",
+              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "Controllers\\TicketsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAkwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:57:11.092Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "BillsController.cs",
+              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\BillsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BillsController.cs",
+              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\BillsController.cs",
+              "RelativeToolTip": "Controllers\\BillsController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAkwDUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:57:44.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAgwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:58:13.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "ServicePlansController.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\ServicePlansController.cs",
               "RelativeDocumentMoniker": "Controllers\\ServicePlansController.cs",
@@ -183,19 +237,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CustomersController.cs",
-              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\CustomersController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
-              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Controllers\\CustomersController.cs",
-              "RelativeToolTip": "Controllers\\CustomersController.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-11T18:54:09.527Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "Payment.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Models\\Payment.cs",
               "RelativeDocumentMoniker": "Models\\Payment.cs",
@@ -207,7 +249,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "Bill.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Models\\Bill.cs",
               "RelativeDocumentMoniker": "Models\\Bill.cs",
@@ -219,7 +261,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "Ticket.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Models\\Ticket.cs",
               "RelativeDocumentMoniker": "Models\\Ticket.cs",
@@ -231,7 +273,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "Hardware.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Models\\Hardware.cs",
               "RelativeDocumentMoniker": "Models\\Hardware.cs",
@@ -243,7 +285,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "ServicePlan.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Models\\ServicePlan.cs",
               "RelativeDocumentMoniker": "Models\\ServicePlan.cs",
@@ -255,31 +297,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ISPContext.cs",
-              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Data\\ISPContext.cs",
-              "RelativeDocumentMoniker": "Data\\ISPContext.cs",
-              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\Data\\ISPContext.cs",
-              "RelativeToolTip": "Data\\ISPContext.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAwwDEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-11T18:32:52.664Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\TCCco\\Desktop\\Assignment\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-11T18:15:16.369Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "Subscription.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Models\\Subscription.cs",
               "RelativeDocumentMoniker": "Models\\Subscription.cs",
@@ -291,7 +309,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "Customer.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Models\\Customer.cs",
               "RelativeDocumentMoniker": "Models\\Customer.cs",
@@ -303,7 +321,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "Assignment",
               "DocumentMoniker": "C:\\Users\\TCCco\\Desktop\\Assignment\\Assignment.csproj",
               "RelativeDocumentMoniker": "Assignment.csproj",
@@ -314,7 +332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "ispmanagement_system_full_solution.cs",
               "DocumentMoniker": "C:\\Users\\TCCco\\Downloads\\ispmanagement_system_full_solution.cs",
               "RelativeDocumentMoniker": "..\\..\\Downloads\\ispmanagement_system_full_solution.cs",
